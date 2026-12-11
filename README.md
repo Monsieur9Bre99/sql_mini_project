@@ -8,13 +8,13 @@ Vous travaillez pour une entreprise de vente en ligne. La direction commerciale 
 
 Pour réaliser ce reporting, vous devrez :
 
-- 1. utiliser au moins une CTE ;
+     1. utiliser au moins une CTE ;
 
-- 2. utiliser au moins une fonction analytique ;
+     2. utiliser au moins une fonction analytique;
 
-- 3. créer une fonction table lorsque cela apporte une réutilisation du code ;
+     3. créer une fonction table lorsque cela apporte une réutilisation du code ;
 
-- 4. créer une procédure stockée générant le rapport final.
+     4. créer une procédure stockée générant le rapport final.
 
 Afin de rendre les traitements réutilisables et faciles à maintenir, certaines requêtes devront être encapsulées dans des fonctions table, puis regroupées au sein d'une procédure stockée chargée de générer le rapport complet.
 
