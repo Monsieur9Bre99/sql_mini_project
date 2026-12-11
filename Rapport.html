@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>untitled</title>
+<style>.markdown-body{-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%;margin:0;color:#1f2328;background-color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji";font-size:16px;line-height:1.5;word-wrap:break-word}.markdown-body .octicon{display:inline-block;fill:currentColor;vertical-align:text-bottom}.markdown-body h1:hover .anchor .octicon-link:before,.markdown-body h2:hover .anchor .octicon-link:before,.markdown-body h3:hover .anchor .octicon-link:before,.markdown-body h4:hover .anchor .octicon-link:before,.markdown-body h5:hover .anchor .octicon-link:before,.markdown-body h6:hover .anchor .octicon-link:before{width:16px;height:16px;content:' ';display:inline-block;background-color:currentColor;-webkit-mask-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' version='1.1' aria-hidden='true'><path fill-rule='evenodd' d='M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z'></path></svg>");mask-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' version='1.1' aria-hidden='true'><path fill-rule='evenodd' d='M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z'></path></svg>")}.markdown-body details,.markdown-body figcaption,.markdown-body figure{display:block}.markdown-body summary{display:list-item}.markdown-body [hidden]{display:none!important}.markdown-body a{background-color:transparent;color:#0969da;text-decoration:none}.markdown-body abbr[title]{border-bottom:none;-webkit-text-decoration:underline dotted;text-decoration:underline dotted}.markdown-body b,.markdown-body strong{font-weight:600}.markdown-body dfn{font-style:italic}.markdown-body h1{margin:.67em 0;font-weight:600;padding-bottom:.3em;font-size:2em;border-bottom:1px solid #d7dde3}.markdown-body mark{background-color:#fff8c5;color:#1f2328}.markdown-body small{font-size:90%}.markdown-body sub,.markdown-body sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}.markdown-body sub{bottom:-.25em}.markdown-body sup{top:-.5em}.markdown-body img{border-style:none;max-width:100%;box-sizing:content-box;background-color:#fff}.markdown-body code,.markdown-body kbd,.markdown-body pre,.markdown-body samp{font-family:monospace;font-size:1em}.markdown-body figure{margin:1em 40px}.markdown-body hr{box-sizing:content-box;overflow:hidden;background:0 0;border-bottom:1px solid #d7dde3;height:.25em;padding:0;margin:24px 0;background-color:#d0d7de;border:0}.markdown-body input{font:inherit;margin:0;overflow:visible;font-family:inherit;font-size:inherit;line-height:inherit}.markdown-body [type=button],.markdown-body [type=reset],.markdown-body [type=submit]{-webkit-appearance:button;appearance:button}.markdown-body [type=checkbox],.markdown-body [type=radio]{box-sizing:border-box;padding:0}.markdown-body [type=number]::-webkit-inner-spin-button,.markdown-body [type=number]::-webkit-outer-spin-button{height:auto}.markdown-body [type=search]::-webkit-search-cancel-button,.markdown-body [type=search]::-webkit-search-decoration{-webkit-appearance:none;appearance:none}.markdown-body ::-webkit-input-placeholder{color:inherit;opacity:.54}.markdown-body ::-webkit-file-upload-button{-webkit-appearance:button;appearance:button;font:inherit}.markdown-body a:hover{text-decoration:underline}.markdown-body ::placeholder{color:#6e7781;opacity:1}.markdown-body hr::before{display:table;content:""}.markdown-body hr::after{display:table;clear:both;content:""}.markdown-body table{border-spacing:0;border-collapse:collapse;display:block;width:max-content;max-width:100%;overflow:auto}.markdown-body td,.markdown-body th{padding:0}.markdown-body details summary{cursor:pointer}.markdown-body details:not([open])>:not(summary){display:none!important}.markdown-body [role=button]:focus,.markdown-body a:focus,.markdown-body input[type=checkbox]:focus,.markdown-body input[type=radio]:focus{outline:2px solid #0969da;outline-offset:-2px;box-shadow:none}.markdown-body [role=button]:focus:not(:focus-visible),.markdown-body a:focus:not(:focus-visible),.markdown-body input[type=checkbox]:focus:not(:focus-visible),.markdown-body input[type=radio]:focus:not(:focus-visible){outline:solid 1px transparent}.markdown-body [role=button]:focus-visible,.markdown-body a:focus-visible,.markdown-body input[type=checkbox]:focus-visible,.markdown-body input[type=radio]:focus-visible{outline:2px solid #0969da;outline-offset:-2px;box-shadow:none}.markdown-body a:not([class]):focus,.markdown-body a:not([class]):focus-visible,.markdown-body input[type=checkbox]:focus,.markdown-body input[type=checkbox]:focus-visible,.markdown-body input[type=radio]:focus,.markdown-body input[type=radio]:focus-visible{outline-offset:0}.markdown-body kbd{display:inline-block;padding:3px 5px;font:11px ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;line-height:10px;color:#1f2328;vertical-align:middle;background-color:#f6f8fa;border:solid 1px rgba(175,184,193,.2);border-bottom-color:rgba(175,184,193,.2);border-radius:6px;box-shadow:inset 0 -1px 0 rgba(175,184,193,.2)}.markdown-body h1,.markdown-body h2,.markdown-body h3,.markdown-body h4,.markdown-body h5,.markdown-body h6{margin-top:24px;margin-bottom:16px;font-weight:600;line-height:1.25}.markdown-body h2{font-weight:600;padding-bottom:.3em;font-size:1.5em;border-bottom:1px solid #d7dde3}.markdown-body h3{font-weight:600;font-size:1.25em}.markdown-body h4{font-weight:600;font-size:1em}.markdown-body h5{font-weight:600;font-size:.875em}.markdown-body h6{font-weight:600;font-size:.85em;color:#656d76}.markdown-body p{margin-top:0;margin-bottom:10px}.markdown-body blockquote{margin:0;padding:0 1em;color:#656d76;border-left:.25em solid #d0d7de}.markdown-body ol,.markdown-body ul{margin-top:0;margin-bottom:0;padding-left:2em}.markdown-body ol ol,.markdown-body ul ol{list-style-type:lower-roman}.markdown-body ol ol ol,.markdown-body ol ul ol,.markdown-body ul ol ol,.markdown-body ul ul ol{list-style-type:lower-alpha}.markdown-body dd{margin-left:0}.markdown-body code,.markdown-body samp,.markdown-body tt{font-family:ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;font-size:12px}.markdown-body pre{margin-top:0;margin-bottom:0;font-family:ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;font-size:12px;word-wrap:normal}.markdown-body .octicon{display:inline-block;overflow:visible!important;vertical-align:text-bottom;fill:currentColor}.markdown-body input::-webkit-inner-spin-button,.markdown-body input::-webkit-outer-spin-button{margin:0;-webkit-appearance:none;appearance:none}.markdown-body .mr-2{margin-right:8px!important}.markdown-body::before{display:table;content:""}.markdown-body::after{display:table;clear:both;content:""}.markdown-body>:first-child{margin-top:0!important}.markdown-body>:last-child{margin-bottom:0!important}.markdown-body a:not([href]){color:inherit;text-decoration:none}.markdown-body .absent{color:#d1242f}.markdown-body .anchor{float:left;padding-right:4px;margin-left:-20px;line-height:1}.markdown-body .anchor:focus{outline:0}.markdown-body blockquote,.markdown-body details,.markdown-body dl,.markdown-body ol,.markdown-body p,.markdown-body pre,.markdown-body table,.markdown-body ul{margin-top:0;margin-bottom:16px}.markdown-body blockquote>:first-child{margin-top:0}.markdown-body blockquote>:last-child{margin-bottom:0}.markdown-body h1 .octicon-link,.markdown-body h2 .octicon-link,.markdown-body h3 .octicon-link,.markdown-body h4 .octicon-link,.markdown-body h5 .octicon-link,.markdown-body h6 .octicon-link{color:#1f2328;vertical-align:middle;visibility:hidden}.markdown-body h1:hover .anchor,.markdown-body h2:hover .anchor,.markdown-body h3:hover .anchor,.markdown-body h4:hover .anchor,.markdown-body h5:hover .anchor,.markdown-body h6:hover .anchor{text-decoration:none}.markdown-body h1:hover .anchor .octicon-link,.markdown-body h2:hover .anchor .octicon-link,.markdown-body h3:hover .anchor .octicon-link,.markdown-body h4:hover .anchor .octicon-link,.markdown-body h5:hover .anchor .octicon-link,.markdown-body h6:hover .anchor .octicon-link{visibility:visible}.markdown-body h1 code,.markdown-body h1 tt,.markdown-body h2 code,.markdown-body h2 tt,.markdown-body h3 code,.markdown-body h3 tt,.markdown-body h4 code,.markdown-body h4 tt,.markdown-body h5 code,.markdown-body h5 tt,.markdown-body h6 code,.markdown-body h6 tt{padding:0 .2em;font-size:inherit}.markdown-body summary h1,.markdown-body summary h2,.markdown-body summary h3,.markdown-body summary h4,.markdown-body summary h5,.markdown-body summary h6{display:inline-block}.markdown-body summary h1 .anchor,.markdown-body summary h2 .anchor,.markdown-body summary h3 .anchor,.markdown-body summary h4 .anchor,.markdown-body summary h5 .anchor,.markdown-body summary h6 .anchor{margin-left:-40px}.markdown-body summary h1,.markdown-body summary h2{padding-bottom:0;border-bottom:0}.markdown-body ol.no-list,.markdown-body ul.no-list{padding:0;list-style-type:none}.markdown-body ol[type="a s"]{list-style-type:lower-alpha}.markdown-body ol[type="A s"]{list-style-type:upper-alpha}.markdown-body ol[type="i s"]{list-style-type:lower-roman}.markdown-body ol[type="I s"]{list-style-type:upper-roman}.markdown-body ol[type="1"]{list-style-type:decimal}.markdown-body div>ol:not([type]){list-style-type:decimal}.markdown-body ol ol,.markdown-body ol ul,.markdown-body ul ol,.markdown-body ul ul{margin-top:0;margin-bottom:0}.markdown-body li>p{margin-top:16px}.markdown-body li+li{margin-top:.25em}.markdown-body dl{padding:0}.markdown-body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:600}.markdown-body dl dd{padding:0 16px;margin-bottom:16px}.markdown-body table th{font-weight:600}.markdown-body table td,.markdown-body table th{padding:6px 13px;border:1px solid #d0d7de}.markdown-body table td>:last-child{margin-bottom:0}.markdown-body table tr{background-color:#fff;border-top:1px solid #d7dde3}.markdown-body table tr:nth-child(2n){background-color:#f6f8fa}.markdown-body table img{background-color:transparent}.markdown-body img[align=right]{padding-left:20px}.markdown-body img[align=left]{padding-right:20px}.markdown-body .emoji{max-width:none;vertical-align:text-top;background-color:transparent}.markdown-body span.frame{display:block;overflow:hidden}.markdown-body span.frame>span{display:block;float:left;width:auto;padding:7px;margin:13px 0 0;overflow:hidden;border:1px solid #d0d7de}.markdown-body span.frame span img{display:block;float:left}.markdown-body span.frame span span{display:block;padding:5px 0 0;clear:both;color:#1f2328}.markdown-body span.align-center{display:block;overflow:hidden;clear:both}.markdown-body span.align-center>span{display:block;margin:13px auto 0;overflow:hidden;text-align:center}.markdown-body span.align-center span img{margin:0 auto;text-align:center}.markdown-body span.align-right{display:block;overflow:hidden;clear:both}.markdown-body span.align-right>span{display:block;margin:13px 0 0;overflow:hidden;text-align:right}.markdown-body span.align-right span img{margin:0;text-align:right}.markdown-body span.float-left{display:block;float:left;margin-right:13px;overflow:hidden}.markdown-body span.float-left span{margin:13px 0 0}.markdown-body span.float-right{display:block;float:right;margin-left:13px;overflow:hidden}.markdown-body span.float-right>span{display:block;margin:13px auto 0;overflow:hidden;text-align:right}.markdown-body code,.markdown-body tt{padding:.2em .4em;margin:0;font-size:85%;white-space:break-spaces;background-color:rgba(175,184,193,.2);border-radius:6px}.markdown-body code br,.markdown-body tt br{display:none}.markdown-body del code{text-decoration:inherit}.markdown-body samp{font-size:85%}.markdown-body pre code{font-size:100%}.markdown-body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}.markdown-body .highlight{margin-bottom:16px}.markdown-body .highlight pre{margin-bottom:0;word-break:normal}.markdown-body .highlight pre,.markdown-body pre{padding:16px;overflow:auto;font-size:85%;line-height:1.45;color:#1f2328;background-color:#f6f8fa;border-radius:6px}.markdown-body pre code,.markdown-body pre tt{display:inline;max-width:auto;padding:0;margin:0;overflow:visible;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}.markdown-body .csv-data td,.markdown-body .csv-data th{padding:5px;overflow:hidden;font-size:12px;line-height:1;text-align:left;white-space:nowrap}.markdown-body .csv-data .blob-num{padding:10px 8px 9px;text-align:right;background:#fff;border:0}.markdown-body .csv-data tr{border-top:0}.markdown-body .csv-data th{font-weight:600;background:#f6f8fa;border-top:0}.markdown-body [data-footnote-ref]::before{content:"["}.markdown-body [data-footnote-ref]::after{content:"]"}.markdown-body .footnotes{font-size:12px;color:#656d76;border-top:1px solid #d0d7de}.markdown-body .footnotes ol{padding-left:16px}.markdown-body .footnotes ol ul{display:inline-block;padding-left:16px;margin-top:16px}.markdown-body .footnotes li{position:relative}.markdown-body .footnotes li:target::before{position:absolute;top:-8px;right:-8px;bottom:-8px;left:-24px;pointer-events:none;content:"";border:2px solid #0969da;border-radius:6px}.markdown-body .footnotes li:target{color:#1f2328}.markdown-body .footnotes .data-footnote-backref g-emoji{font-family:monospace}.markdown-body .pl-c{color:#57606a}.markdown-body .pl-c1,.markdown-body .pl-s .pl-v{color:#0550ae}.markdown-body .pl-e,.markdown-body .pl-en{color:#6639ba}.markdown-body .pl-s .pl-s1,.markdown-body .pl-smi{color:#24292f}.markdown-body .pl-ent{color:#116329}.markdown-body .pl-k{color:#cf222e}.markdown-body .pl-pds,.markdown-body .pl-s,.markdown-body .pl-s .pl-pse .pl-s1,.markdown-body .pl-sr,.markdown-body .pl-sr .pl-cce,.markdown-body .pl-sr .pl-sra,.markdown-body .pl-sr .pl-sre{color:#0a3069}.markdown-body .pl-smw,.markdown-body .pl-v{color:#953800}.markdown-body .pl-bu{color:#82071e}.markdown-body .pl-ii{color:#f6f8fa;background-color:#82071e}.markdown-body .pl-c2{color:#f6f8fa;background-color:#cf222e}.markdown-body .pl-sr .pl-cce{font-weight:700;color:#116329}.markdown-body .pl-ml{color:#3b2300}.markdown-body .pl-mh,.markdown-body .pl-mh .pl-en,.markdown-body .pl-ms{font-weight:700;color:#0550ae}.markdown-body .pl-mi{font-style:italic;color:#24292f}.markdown-body .pl-mb{font-weight:700;color:#24292f}.markdown-body .pl-md{color:#82071e;background-color:#ffebe9}.markdown-body .pl-mi1{color:#116329;background-color:#dafbe1}.markdown-body .pl-mc{color:#953800;background-color:#ffd8b5}.markdown-body .pl-mi2{color:#eaeef2;background-color:#0550ae}.markdown-body .pl-mdr{font-weight:700;color:#8250df}.markdown-body .pl-ba{color:#57606a}.markdown-body .pl-sg{color:#8c959f}.markdown-body .pl-corl{text-decoration:underline;color:#0a3069}.markdown-body g-emoji{display:inline-block;min-width:1ch;font-family:"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";font-size:1em;font-style:normal!important;font-weight:400;line-height:1;vertical-align:-.075em}.markdown-body g-emoji img{width:1em;height:1em}.markdown-body .task-list-item{list-style-type:none}.markdown-body .task-list-item label{font-weight:400}.markdown-body .task-list-item.enabled label{cursor:pointer}.markdown-body .task-list-item+.task-list-item{margin-top:4px}.markdown-body .task-list-item .handle{display:none}.markdown-body .task-list-item-checkbox{margin:0 .2em .25em -1.4em;vertical-align:middle}.markdown-body .contains-task-list:dir(rtl) .task-list-item-checkbox{margin:0 -1.6em .25em .2em}.markdown-body .contains-task-list{position:relative}.markdown-body .contains-task-list:focus-within .task-list-item-convert-container,.markdown-body .contains-task-list:hover .task-list-item-convert-container{display:block;width:auto;height:24px;overflow:visible;clip:auto}.markdown-body ::-webkit-calendar-picker-indicator{filter:invert(50%)}.markdown-body .markdown-alert{padding:8px 16px;margin-bottom:16px;color:inherit;border-left:.25em solid #d0d7de}.markdown-body .markdown-alert>:first-child{margin-top:0}.markdown-body .markdown-alert>:last-child{margin-bottom:0}.markdown-body .markdown-alert .markdown-alert-title{display:flex;font-weight:500;align-items:center;line-height:1}.markdown-body .markdown-alert.markdown-alert-note{border-left-color:#0969da}.markdown-body .markdown-alert.markdown-alert-note .markdown-alert-title{color:#0969da}.markdown-body .markdown-alert.markdown-alert-important{border-left-color:#8250df}.markdown-body .markdown-alert.markdown-alert-important .markdown-alert-title{color:#8250df}.markdown-body .markdown-alert.markdown-alert-warning{border-left-color:#9a6700}.markdown-body .markdown-alert.markdown-alert-warning .markdown-alert-title{color:#9a6700}.markdown-body .markdown-alert.markdown-alert-tip{border-left-color:#1f883d}.markdown-body .markdown-alert.markdown-alert-tip .markdown-alert-title{color:#1a7f37}.markdown-body .markdown-alert.markdown-alert-caution{border-left-color:#cf222e}.markdown-body .markdown-alert.markdown-alert-caution .markdown-alert-title{color:#d1242f}
+pre code.hljs{display:block;overflow-x:auto;padding:1em}code.hljs{padding:3px 5px}/*!
+  Theme: GitHub
+  Description: Light theme as seen on github.com
+  Author: github.com
+  Maintainer: @Hirse
+  Updated: 2021-05-15
+
+  Outdated base version: https://github.com/primer/github-syntax-light
+  Current colors taken from GitHub's CSS
+*/.hljs{color:#24292e;background:#fff}.hljs-doctag,.hljs-keyword,.hljs-meta .hljs-keyword,.hljs-template-tag,.hljs-template-variable,.hljs-type,.hljs-variable.language_{color:#d73a49}.hljs-title,.hljs-title.class_,.hljs-title.class_.inherited__,.hljs-title.function_{color:#6f42c1}.hljs-attr,.hljs-attribute,.hljs-literal,.hljs-meta,.hljs-number,.hljs-operator,.hljs-selector-attr,.hljs-selector-class,.hljs-selector-id,.hljs-variable{color:#005cc5}.hljs-meta .hljs-string,.hljs-regexp,.hljs-string{color:#032f62}.hljs-built_in,.hljs-symbol{color:#e36209}.hljs-code,.hljs-comment,.hljs-formula{color:#6a737d}.hljs-name,.hljs-quote,.hljs-selector-pseudo,.hljs-selector-tag{color:#22863a}.hljs-subst{color:#24292e}.hljs-section{color:#005cc5;font-weight:700}.hljs-bullet{color:#735c0f}.hljs-emphasis{color:#24292e;font-style:italic}.hljs-strong{color:#24292e;font-weight:700}.hljs-addition{color:#22863a;background-color:#f0fff4}.hljs-deletion{color:#b31d28;background-color:#ffeef0}</style>
+<style>
+.markdown-body {
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif !important;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.markdown-body h1, .markdown-body h2, .markdown-body h3 { color: #2563eb; }
+
+.markdown-body h1 { border-bottom: 2px solid currentColor; }
+.markdown-body h2 { border-bottom: 1px solid currentColor; }
+.markdown-body h3 { border-bottom: none; }
+.markdown-body blockquote {
+  border-left: 4px solid #2563eb;
+  border-radius: 0 8px 8px 0;
+}
+
+.markdown-body pre { border-radius: 8px; }
+.markdown-body table th {
+  background: #2563eb !important;
+  color: #fff !important;
+}
+
+.md-toc { border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; }
+
+.md-toc-title { color: #2563eb; }
+
+.code-block-header { background: #2563eb0d; }
+
+.code-block-lang { color: #2563eb; }
+
+</style>
+<style></style>
+<style>
+body {
+  margin: 0; padding: 40px 20px;
+  background: #fff;
+  display: flex; justify-content: center;
+}
+.markdown-body {
+  max-width: 960px; width: 100%;
+  padding: 32px;
+  font-size: 15px; line-height: 1.7;
+  color: #1f2328;
+}
+.code-block-wrapper {
+  position: relative; margin: 16px 0; border-radius: 8px;
+  overflow: hidden; border: 1px solid #d1d9e0;
+  background: #f6f8fa;
+}
+.code-block-wrapper pre { margin: 0 !important; border: none !important; border-radius: 0 !important; }
+.code-block-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 4px 6px 4px 14px; min-height: 32px;
+  background: #f0f3f6;
+  border-bottom: 1px solid #d1d9e0;
+}
+.code-block-lang {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 11px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.5px; color: #656d76;
+}
+.code-copy-btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 11px; font-weight: 500; cursor: pointer;
+  color: #656d76;
+  background: transparent; border: 1px solid transparent;
+  border-radius: 6px; padding: 4px 10px;
+}
+.code-copy-btn:hover {
+  color: #1f2328;
+  background: #fff;
+  border-color: #d1d9e0;
+}
+.code-copy-btn.copied { color: #22c55e; }
+@media print { .page-break { break-after: page; page-break-after: always; } }
+</style>
+</head>
+<body>
+<article class="markdown-body"><h1 id="rapport-reporting-commercial">RAPPORT : REPORTING COMMERCIAL</h1>
+<h3 id="base-de-donnes-sqlam1dat">Base de données : SQLAM1DAT</h3>
+<h3 id="sgbd-sql-server">SGBD            : SQL Server</h3>
+<h3 id="github-httpsgithubcommonsieur9bre99sql_mini_project">GITHUB            : <a href="https://github.com/Monsieur9Bre99/sql_mini_project">https://github.com/Monsieur9Bre99/sql_mini_project</a></h3>
+<div class="code-block-wrapper"><div class="code-block-header"><span class="code-block-lang">MIND</span><button class="code-copy-btn" type="button" aria-label="Copy"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="code-copy-label">Copy</span></button></div><pre><code class="language-MIND">                    sp_RapportCommercial
+                             |
+        ------------------------------------------------
+        |                    |              |          |
+     fn_KPI()      fn_Segmentation()   fn_Ventes()   fn_Top()
+        |                    |              |          |
+        ------------------------------------------------
+                             |
+                     fn_LignesVentes()
+                             |
+        ------------------------------------------------
+        |            |             |           |       |
+     Clients    Commandes    Détails    Articles   Catégories 
+</code></pre></div>
+<h2 id="1-indicateurs-cls-excution-complte">1. Indicateurs clés — Exécution complète</h2>
+<table>
+<thead>
+<tr>
+<th>Indicateur</th>
+<th align="right">Résultat</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nombre de clients</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td>Nombre de commandes validées</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td>Nombre d'articles référencés</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td>Quantité totale vendue</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td>Chiffre d'affaires HT</td>
+<td align="right">12 700,00 €</td>
+</tr>
+<tr>
+<td>Panier moyen</td>
+<td align="right">1 270,00 €</td>
+</tr>
+</tbody></table>
+<h2 id="2-segmentation-des-clients-excution-complte">2. Segmentation des clients — Exécution complète</h2>
+<table>
+<thead>
+<tr>
+<th align="right">ID client</th>
+<th>Nom</th>
+<th>Prénom</th>
+<th align="right">Commandes</th>
+<th align="right">Quantité achetée</th>
+<th align="right">CA HT</th>
+<th>Segment</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">5</td>
+<td>Robert</td>
+<td>Nathan</td>
+<td align="right">2</td>
+<td align="right">6</td>
+<td align="right">3 100,00 €</td>
+<td>BRONZE</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Bernard</td>
+<td>Emma</td>
+<td align="right">2</td>
+<td align="right">5</td>
+<td align="right">2 160,00 €</td>
+<td>BRONZE</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td>Dubois</td>
+<td>Hugo</td>
+<td align="right">1</td>
+<td align="right">2</td>
+<td align="right">1 870,00 €</td>
+<td>BRONZE</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td>Durand</td>
+<td>Camille</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1 600,00 €</td>
+<td>BRONZE</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td>Moreau</td>
+<td>Louis</td>
+<td align="right">1</td>
+<td align="right">3</td>
+<td align="right">1 450,00 €</td>
+<td>BRONZE</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>Thomas</td>
+<td>Lea</td>
+<td align="right">1</td>
+<td align="right">3</td>
+<td align="right">1 000,00 €</td>
+<td>BRONZE</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Martin</td>
+<td>Lucas</td>
+<td align="right">1</td>
+<td align="right">4</td>
+<td align="right">805,00 €</td>
+<td>BRONZE</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td>Petit</td>
+<td>Jules</td>
+<td align="right">1</td>
+<td align="right">3</td>
+<td align="right">715,00 €</td>
+<td>BRONZE</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td>Richard</td>
+<td>Sarah</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+<td>BRONZE</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td>Simon</td>
+<td>Chloe</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+<td>BRONZE</td>
+</tr>
+</tbody></table>
+<h3 id="rgles-de-segmentation">Règles de segmentation</h3>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th align="right">Chiffre d'affaires HT</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>GOLD</td>
+<td align="right">Supérieur à 10 000 €</td>
+</tr>
+<tr>
+<td>SILVER</td>
+<td align="right">De 5 000 € à 10 000 € inclus</td>
+</tr>
+<tr>
+<td>BRONZE</td>
+<td align="right">Inférieur à 5 000 €</td>
+</tr>
+</tbody></table>
+<h2 id="3-analyse-des-ventes-par-catgorie-excution-complte">3. Analyse des ventes par catégorie — Exécution complète</h2>
+<table>
+<thead>
+<tr>
+<th align="right">ID catégorie</th>
+<th>Catégorie</th>
+<th align="right">Articles distincts vendus</th>
+<th align="right">Quantité totale vendue</th>
+<th align="right">CA HT</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">4</td>
+<td>PC Portable</td>
+<td align="right">4</td>
+<td align="right">5</td>
+<td align="right">4 200,00 €</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td>Smartphones</td>
+<td align="right">2</td>
+<td align="right">2</td>
+<td align="right">2 050,00 €</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td>OLED</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1 800,00 €</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td>QLED</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1 600,00 €</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td>Accessoires</td>
+<td align="right">5</td>
+<td align="right">17</td>
+<td align="right">1 550,00 €</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>PC Fixe</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1 500,00 €</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Informatique</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Téléphones</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td>TV</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td>Tablettes</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+</tbody></table>
+<h2 id="4-top-3-des-articles-par-client-excution-complte">4. Top 3 des articles par client — Exécution complète</h2>
+<p>Le classement est effectué séparément pour chaque client. Il est fondé sur la quantité totale commandée, puis sur le chiffre d'affaires HT en cas d'égalité.</p>
+<table>
+<thead>
+<tr>
+<th align="right">ID client</th>
+<th>Client</th>
+<th align="right">ID article</th>
+<th>Article</th>
+<th align="right">Quantité commandée</th>
+<th align="right">CA HT</th>
+<th align="right">Rang</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td>Lucas Martin</td>
+<td align="right">5</td>
+<td>Clavier Logitech</td>
+<td align="right">2</td>
+<td align="right">80,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Lucas Martin</td>
+<td align="right">1</td>
+<td>Dell Inspiron 15</td>
+<td align="right">1</td>
+<td align="right">700,00 €</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Lucas Martin</td>
+<td align="right">6</td>
+<td>Souris Logitech</td>
+<td align="right">1</td>
+<td align="right">25,00 €</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Emma Bernard</td>
+<td align="right">13</td>
+<td>Casque Sony</td>
+<td align="right">3</td>
+<td align="right">360,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Emma Bernard</td>
+<td align="right">7</td>
+<td>iPhone 15</td>
+<td align="right">1</td>
+<td align="right">1 100,00 €</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Emma Bernard</td>
+<td align="right">1</td>
+<td>Dell Inspiron 15</td>
+<td align="right">1</td>
+<td align="right">700,00 €</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td>Hugo Dubois</td>
+<td align="right">10</td>
+<td>TV LG OLED</td>
+<td align="right">1</td>
+<td align="right">1 800,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td>Hugo Dubois</td>
+<td align="right">14</td>
+<td>Webcam Logitech</td>
+<td align="right">1</td>
+<td align="right">70,00 €</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>Lea Thomas</td>
+<td align="right">6</td>
+<td>Souris Logitech</td>
+<td align="right">2</td>
+<td align="right">50,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>Lea Thomas</td>
+<td align="right">8</td>
+<td>Samsung Galaxy S24</td>
+<td align="right">1</td>
+<td align="right">950,00 €</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>Nathan Robert</td>
+<td align="right">5</td>
+<td>Clavier Logitech</td>
+<td align="right">2</td>
+<td align="right">80,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>Nathan Robert</td>
+<td align="right">4</td>
+<td>Tour Gaming Asus</td>
+<td align="right">1</td>
+<td align="right">1 500,00 €</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>Nathan Robert</td>
+<td align="right">3</td>
+<td>MacBook Air</td>
+<td align="right">1</td>
+<td align="right">1 200,00 €</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td>Jules Petit</td>
+<td align="right">2</td>
+<td>HP Pavilion</td>
+<td align="right">1</td>
+<td align="right">650,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td>Jules Petit</td>
+<td align="right">5</td>
+<td>Clavier Logitech</td>
+<td align="right">1</td>
+<td align="right">40,00 €</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td>Jules Petit</td>
+<td align="right">6</td>
+<td>Souris Logitech</td>
+<td align="right">1</td>
+<td align="right">25,00 €</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td>Camille Durand</td>
+<td align="right">11</td>
+<td>TV Samsung QLED</td>
+<td align="right">1</td>
+<td align="right">1 600,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td>Louis Moreau</td>
+<td align="right">12</td>
+<td>Ecran Samsung 27</td>
+<td align="right">2</td>
+<td align="right">500,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td>Louis Moreau</td>
+<td align="right">15</td>
+<td>Lenovo ThinkPad</td>
+<td align="right">1</td>
+<td align="right">950,00 €</td>
+<td align="right">2</td>
+</tr>
+</tbody></table>
+<h2 id="5-excution-avec-filtre-de-dates">5. Exécution avec filtre de dates</h2>
+<p>Une seconde exécution de la procédure a été exportée avec un filtre de dates. Les dates exactes des paramètres ne figurent pas dans le fichier de résultats fourni ; elles ne sont donc pas précisées ici.</p>
+<h3 id="51-indicateurs-cls">5.1 Indicateurs clés</h3>
+<table>
+<thead>
+<tr>
+<th>Indicateur</th>
+<th align="right">Résultat</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nombre de clients</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td>Nombre de commandes validées</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td>Nombre d'articles référencés</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td>Quantité totale vendue</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td>Chiffre d'affaires HT</td>
+<td align="right">4 595,00 €</td>
+</tr>
+<tr>
+<td>Panier moyen</td>
+<td align="right">1 148,75 €</td>
+</tr>
+</tbody></table>
+<h3 id="52-segmentation-des-clients">5.2 Segmentation des clients</h3>
+<table>
+<thead>
+<tr>
+<th align="right">ID client</th>
+<th>Nom</th>
+<th>Prénom</th>
+<th align="right">Commandes</th>
+<th align="right">Quantité achetée</th>
+<th align="right">CA HT</th>
+<th>Segment</th>
+<th align="right">Rang</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">5</td>
+<td>Robert</td>
+<td>Nathan</td>
+<td align="right">1</td>
+<td align="right">2</td>
+<td align="right">1 570,00 €</td>
+<td>BRONZE</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Bernard</td>
+<td>Emma</td>
+<td align="right">1</td>
+<td align="right">2</td>
+<td align="right">1 220,00 €</td>
+<td>BRONZE</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>Thomas</td>
+<td>Lea</td>
+<td align="right">1</td>
+<td align="right">3</td>
+<td align="right">1 000,00 €</td>
+<td>BRONZE</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Martin</td>
+<td>Lucas</td>
+<td align="right">1</td>
+<td align="right">4</td>
+<td align="right">805,00 €</td>
+<td>BRONZE</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td>Dubois</td>
+<td>Hugo</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+<td>BRONZE</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td>Richard</td>
+<td>Sarah</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+<td>BRONZE</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td>Petit</td>
+<td>Jules</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+<td>BRONZE</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td>Durand</td>
+<td>Camille</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+<td>BRONZE</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td>Moreau</td>
+<td>Louis</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+<td>BRONZE</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td>Simon</td>
+<td>Chloe</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+<td>BRONZE</td>
+<td align="right">10</td>
+</tr>
+</tbody></table>
+<h3 id="53-ventes-par-catgorie">5.3 Ventes par catégorie</h3>
+<table>
+<thead>
+<tr>
+<th align="right">ID catégorie</th>
+<th>Catégorie</th>
+<th align="right">Articles distincts vendus</th>
+<th align="right">Quantité totale vendue</th>
+<th align="right">CA HT</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">7</td>
+<td>Smartphones</td>
+<td align="right">2</td>
+<td align="right">2</td>
+<td align="right">2 050,00 €</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>PC Fixe</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1 500,00 €</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>PC Portable</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">700,00 €</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td>Accessoires</td>
+<td align="right">4</td>
+<td align="right">7</td>
+<td align="right">345,00 €</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Informatique</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Téléphones</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td>TV</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td>Tablettes</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td>OLED</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td>QLED</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0,00 €</td>
+</tr>
+</tbody></table>
+<h3 id="54-top-3-des-articles-par-client">5.4 Top 3 des articles par client</h3>
+<table>
+<thead>
+<tr>
+<th align="right">ID client</th>
+<th>Client</th>
+<th align="right">ID article</th>
+<th>Article</th>
+<th align="right">Quantité commandée</th>
+<th align="right">CA HT</th>
+<th align="right">Rang</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td>Lucas Martin</td>
+<td align="right">5</td>
+<td>Clavier Logitech</td>
+<td align="right">2</td>
+<td align="right">80,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Lucas Martin</td>
+<td align="right">1</td>
+<td>Dell Inspiron 15</td>
+<td align="right">1</td>
+<td align="right">700,00 €</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Emma Bernard</td>
+<td align="right">7</td>
+<td>iPhone 15</td>
+<td align="right">1</td>
+<td align="right">1 100,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Emma Bernard</td>
+<td align="right">13</td>
+<td>Casque Sony</td>
+<td align="right">1</td>
+<td align="right">120,00 €</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>Lea Thomas</td>
+<td align="right">6</td>
+<td>Souris Logitech</td>
+<td align="right">2</td>
+<td align="right">50,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>Lea Thomas</td>
+<td align="right">8</td>
+<td>Samsung Galaxy S24</td>
+<td align="right">1</td>
+<td align="right">950,00 €</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>Nathan Robert</td>
+<td align="right">4</td>
+<td>Tour Gaming Asus</td>
+<td align="right">1</td>
+<td align="right">1 500,00 €</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>Nathan Robert</td>
+<td align="right">14</td>
+<td>Webcam Logitech</td>
+<td align="right">1</td>
+<td align="right">70,00 €</td>
+<td align="right">2</td>
+</tr>
+</tbody></table>
+<h2 id="6-lments-sql-mis-en-uvre">6. Éléments SQL mis en œuvre</h2>
+<table>
+<thead>
+<tr>
+<th>Élément</th>
+<th>Utilisation dans le projet</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fonction table</td>
+<td>Centralisation des lignes de ventes et des filtres</td>
+</tr>
+<tr>
+<td>CTE (<code>WITH</code>)</td>
+<td>Préparation et agrégation des données</td>
+</tr>
+<tr>
+<td>Fonctions d'agrégation</td>
+<td><code>COUNT</code>, <code>SUM</code>, <code>AVG</code>, <code>MIN</code>, <code>MAX</code></td>
+</tr>
+<tr>
+<td>Fonction analytique</td>
+<td><code>ROW_NUMBER</code>, <code>RANK</code>, <code>DENSE_RANK</code></td>
+</tr>
+<tr>
+<td>Jointures</td>
+<td>Liaison des clients, commandes, détails, articles et catégories</td>
+</tr>
+<tr>
+<td>Fonctions table valorisées</td>
+<td>Réutilisation des traitements de reporting</td>
+</tr>
+<tr>
+<td>Procédure stockée</td>
+<td>Génération des différents jeux de résultats</td>
+</tr>
+<tr>
+<td>Paramètres</td>
+<td>Top N et filtre de dates</td>
+</tr>
+</tbody></table>
+<h2 id="7-excution">7. Exécution</h2>
+</article>
+<script>
+document.querySelectorAll('.code-copy-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var pre=btn.closest('.code-block-wrapper').querySelector('pre');
+    navigator.clipboard.writeText(pre.textContent).then(function(){
+      var label=btn.querySelector('.code-copy-label');
+      var svg=btn.querySelector('svg');
+      label.textContent='Copied!';
+      svg.innerHTML='<polyline points="20 6 9 17 4 12"/>';
+      btn.classList.add('copied');
+      setTimeout(function(){
+        label.textContent='Copy';
+        svg.innerHTML='<rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>';
+        btn.classList.remove('copied');
+      },2000);
+    });
+  });
+});
+</script>
+</body>
+</html>
